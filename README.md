@@ -8,9 +8,9 @@
 
 *所有复杂，皆可封装；所有重复，皆可自动化。*
 
-### [在 mzsh.me 查看我的作品、案例与文章](https://mzsh.me/zh/)
+### [在 mzsh.me 查看我的作品、案例与文章](https://mzsh.me/g/)
 
-[开发合作与交流](https://mzsh.me/zh/contact/) · [支持我的工作](https://github.com/sponsors/mengzhishanghun)
+[开发合作与交流](https://mzsh.me/g/contact/) · [支持我的工作](https://github.com/sponsors/mengzhishanghun)
 
 ---
 
@@ -24,6 +24,6 @@ I also develop Unreal Engine plugins, developer tools, and workflow automation.
 
 *All complexity can be encapsulated; all repetition can be automated.*
 
-### [Explore my work, case studies, and articles at mzsh.me](https://mzsh.me/en/)
+### [Explore my work, case studies, and articles at mzsh.me](https://mzsh.me/g/)
 
-[Get in touch](https://mzsh.me/en/contact/) · [Support my work](https://github.com/sponsors/mengzhishanghun)
+[Get in touch](https://mzsh.me/g/contact/) · [Support my work](https://github.com/sponsors/mengzhishanghun)
