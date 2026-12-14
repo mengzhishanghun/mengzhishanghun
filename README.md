@@ -10,7 +10,7 @@
 
 ### [在 mzsh.me 查看我的作品、案例与文章](https://mzsh.me/g/)
 
-[开发合作与交流](https://mzsh.me/g/contact/) · [支持我的工作](https://github.com/sponsors/mengzhishanghun)
+[开发合作与交流](https://mzsh.me/g/contact/) · [支持我的工作](https://mzsh.me/g/support/)
 
 ---
 
@@ -26,4 +26,4 @@ I also develop Unreal Engine plugins, developer tools, and workflow automation.
 
 ### [Explore my work, case studies, and articles at mzsh.me](https://mzsh.me/g/)
 
-[Get in touch](https://mzsh.me/g/contact/) · [Support my work](https://github.com/sponsors/mengzhishanghun)
+[Get in touch](https://mzsh.me/g/contact/) · [Support my work](https://mzsh.me/g/support/)
