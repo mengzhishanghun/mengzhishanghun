@@ -30,7 +30,7 @@
 **写作与博客**
 
 - [MDBlogPacker](https://github.com/MZSH-Tools/MDBlogPacker)：把 Markdown 里的本地图片转成 Base64 内嵌，复制后可直接发博客
-- [MDImageEmbed](https://github.com/MZSH-ObsidianPlugins/MDImageEmbed)：Obsidian 插件：把笔记里的本地图片转成 Base64 内嵌，方便发布和分享
+- [MDImageEmbed](https://github.com/MZSH-ObsidianPlugins/MDImageEmbed)：在 Obsidian 里把笔记的本地图片转成 Base64 内嵌，方便发布和分享
 
 **其他**
 
