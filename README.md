@@ -1,6 +1,6 @@
 # 你好，我是小毛
 
-**[Unreal Engine plugins and developer tools by Xiao Mao: read this in English on mzsh.me](https://mzsh.me/g/en/)**
+**[Unreal Engine plugins and developer tools by Xiao Mao. See them in English on mzsh.me](https://mzsh.me/g/en/)**
 
 独立开发者 · Unreal Engine · C++ · Python
 
