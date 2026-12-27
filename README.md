@@ -6,11 +6,21 @@
 
 也开发 UE 插件、开发工具与自动化流程。
 
+正在做 MCP 系列插件，让 AI 直接在虚幻编辑器里搭蓝图、做界面。
+
+*Unreal Engine developer. I build plugins that let AI work directly inside the UE editor.*
+
 *所有复杂，皆可封装；所有重复，皆可自动化。*
 
 ### [在 mzsh.me 查看我的作品、案例与文章](https://mzsh.me/g/)
 
 [开发合作与交流](https://mzsh.me/g/contact/) · [支持我的工作](https://mzsh.me/g/support/)
+
+## 已上架的 UE 插件
+
+- **AI 与编辑器**：[MCPBlueprint](https://mzsh.me/g/works/mcp-blueprint/) · [AIDataAsset](https://mzsh.me/g/works/ai-data-asset/) · [SimpleAssetCleaner](https://mzsh.me/g/works/simple-asset-cleaner/) · [SimpleAssetNamer](https://mzsh.me/g/works/simple-asset-namer/) · [SimpleBPInheritFix](https://mzsh.me/g/works/simple-bp-inherit-fix/) · [SimpleStaticMeshMerger](https://mzsh.me/g/works/simple-static-mesh-merger/) · [SimpleLevelSeqSmooth](https://mzsh.me/g/works/simple-level-seq-smooth/)
+- **网络通信**：[SimpleTCPClient](https://mzsh.me/g/works/simple-tcp-client/) · [SimpleTCPServer](https://mzsh.me/g/works/simple-tcp-server/) · [SimpleUDP](https://mzsh.me/g/works/simple-udp/) · [SimpleWebSocket](https://mzsh.me/g/works/simple-websocket/) · [SimpleSSHTunnel](https://mzsh.me/g/works/simple-ssh-tunnel/)
+- **数据与运行**：[SimpleAutoEnum](https://mzsh.me/g/works/simple-auto-enum/) · [SimpleByteConversion](https://mzsh.me/g/works/simple-byte-conversion/) · [SimpleConfigExclude](https://mzsh.me/g/works/simple-config-exclude/) · [SimpleInputSimulator](https://mzsh.me/g/works/simple-input-simulator/) · [SimpleLauncher](https://mzsh.me/g/works/simple-launcher/)
 
 ## 开源工具
 
