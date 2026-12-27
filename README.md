@@ -18,7 +18,7 @@
 
 ## 已上架的 UE 插件
 
-- **AI 与编辑器**：[MCPBlueprint](https://mzsh.me/g/works/mcp-blueprint/) · [AIDataAsset](https://mzsh.me/g/works/ai-data-asset/) · [SimpleAssetCleaner](https://mzsh.me/g/works/simple-asset-cleaner/) · [SimpleAssetNamer](https://mzsh.me/g/works/simple-asset-namer/) · [SimpleBPInheritFix](https://mzsh.me/g/works/simple-bp-inherit-fix/) · [SimpleStaticMeshMerger](https://mzsh.me/g/works/simple-static-mesh-merger/) · [SimpleLevelSeqSmooth](https://mzsh.me/g/works/simple-level-seq-smooth/)
+- **AI 与编辑器**：[MCPBlueprint](https://mzsh.me/g/works/mcp-blueprint/) · [MCPUMG](https://mzsh.me/g/works/mcp-umg/) · [AIDataAsset](https://mzsh.me/g/works/ai-data-asset/) · [SimpleAssetCleaner](https://mzsh.me/g/works/simple-asset-cleaner/) · [SimpleAssetNamer](https://mzsh.me/g/works/simple-asset-namer/) · [SimpleBPInheritFix](https://mzsh.me/g/works/simple-bp-inherit-fix/) · [SimpleStaticMeshMerger](https://mzsh.me/g/works/simple-static-mesh-merger/) · [SimpleLevelSeqSmooth](https://mzsh.me/g/works/simple-level-seq-smooth/)
 - **网络通信**：[SimpleTCPClient](https://mzsh.me/g/works/simple-tcp-client/) · [SimpleTCPServer](https://mzsh.me/g/works/simple-tcp-server/) · [SimpleUDP](https://mzsh.me/g/works/simple-udp/) · [SimpleWebSocket](https://mzsh.me/g/works/simple-websocket/) · [SimpleSSHTunnel](https://mzsh.me/g/works/simple-ssh-tunnel/)
 - **数据与运行**：[SimpleAutoEnum](https://mzsh.me/g/works/simple-auto-enum/) · [SimpleByteConversion](https://mzsh.me/g/works/simple-byte-conversion/) · [SimpleConfigExclude](https://mzsh.me/g/works/simple-config-exclude/) · [SimpleInputSimulator](https://mzsh.me/g/works/simple-input-simulator/) · [SimpleLauncher](https://mzsh.me/g/works/simple-launcher/)
 
