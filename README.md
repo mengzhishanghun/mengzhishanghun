@@ -1,5 +1,7 @@
 # 你好，我是小毛
 
+**[Unreal Engine plugins and developer tools by Xiao Mao: read this in English on mzsh.me](https://mzsh.me/g/en/)**
+
 独立开发者 · Unreal Engine · C++ · Python
 
 从事游戏开发、数字孪生、VR 交互、数字人与 AI 交互，以及驾驶、飞行等仿真系统开发。
@@ -7,8 +9,6 @@
 也开发 UE 插件、开发工具与自动化流程。
 
 正在做 MCP 系列插件，让 AI 直接在虚幻编辑器里搭蓝图、做界面。
-
-*Unreal Engine developer. I build plugins that let AI work directly inside the UE editor.*
 
 *所有复杂，皆可封装；所有重复，皆可自动化。*
 
